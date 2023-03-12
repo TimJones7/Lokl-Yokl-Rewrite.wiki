@@ -2,8 +2,8 @@ This is a placeholder ticket that will explain the process we follow for holding
 
 
 
-> ### Retro Items:
-###### Sprint retro items are a list of questions that contributors can choose and are encouraged to respond to in order to strive for continuous improvement as a team.
+### Retro Items:
+> ###### Sprint retro items are a list of questions that contributors can choose and are encouraged to respond to in order to strive for continuous improvement as a team.
 Examples of retro items:
 - What's going well
 - What's halting progress
