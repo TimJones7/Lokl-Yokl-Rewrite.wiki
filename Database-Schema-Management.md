@@ -1,0 +1,1 @@
+This is a placeholder page which will explain our process for how we manage the database schema
