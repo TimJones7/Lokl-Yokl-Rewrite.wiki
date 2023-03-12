@@ -1,0 +1,1 @@
+This is a placeholder page that will explain our deployment infrastructure and environments. As a note, our test environment will have the entire app hidden behind security such that only project contributors will be able to login and have access to the app.
