@@ -1,0 +1,1 @@
+This is a placeholder page for information regarding how we will be using docker and with brief information on what docker is and how it works along with links to external resources
