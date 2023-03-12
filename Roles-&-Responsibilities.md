@@ -5,6 +5,7 @@ This is a placeholder page that will explain different types of contributor role
 - Ensuring everyone has access to the appropriate knowledge and resources needed for their jobs
 - Writing Front End and Back End automated tests
 - Getting milestones created for necessary work
+- Managing deployment server passwords, secrets and database user accounts
 
 
 ### Iteration Manager:
