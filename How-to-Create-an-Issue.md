@@ -1,0 +1,1 @@
+This is a placeholder page that will explain the process and requirements for creating Issues. This relies on Gherkin concepts
