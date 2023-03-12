@@ -1,0 +1,1 @@
+This is a placeholder page that will explain the configuration of our project board and the metrics we are able to view within it
