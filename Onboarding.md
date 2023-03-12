@@ -1,0 +1,1 @@
+This is a placeholder page that will explain all necessary prerequisite steps needed in order to be able to contribute to this project
