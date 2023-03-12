@@ -1,0 +1,1 @@
+This is a placeholder ticket that will explain the process we follow for holding sprint retrospective meetings
