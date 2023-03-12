@@ -1,0 +1,1 @@
+this is a placeholder page which will explain the process for how our code is managed and promoted through environments. The goal is continuous delivery without instant releases upon 100% code coverage testing passing 
