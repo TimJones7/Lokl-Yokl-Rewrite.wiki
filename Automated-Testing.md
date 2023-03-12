@@ -5,3 +5,4 @@ ToDo: Learn Jasmine & Karma for Angular testing
 
 Resources:
 - https://www.youtube.com/watch?v=BumgayeUC08
+- https://testing-angular.com/introduction/#introduction
